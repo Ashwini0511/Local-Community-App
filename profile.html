@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Profile · Pune Community{% endblock %}
+
+{% block content %}
+<header class="topbar">
+  <div class="topbar-left"><span>Profile</span></div>
+</header>
+
+<div class="profile-header">
+  <img class="profile-avatar" src="{{ user.avatar }}" alt="{{ user.name }}">
+  <h1 class="profile-name">{{ user.name }}</h1>
+  <p class="profile-sub">📍 {{ user.neighborhood }}</p>
+</div>
+
+<div class="stat-row">
+  <div class="stat-item">
+    <span class="stat-num">{{ post_count }}</span>
+    <span class="stat-label">Posts</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">142</span>
+    <span class="stat-label">Followers</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">98</span>
+    <span class="stat-label">Following</span>
+  </div>
+</div>
+
+<div class="feed-list">
+  <div class="empty-state">
+    <p>Your posts will appear here.</p>
+  </div>
+</div>
+{% endblock %}
